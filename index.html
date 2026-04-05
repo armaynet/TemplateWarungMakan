@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{NAMA_USAHA}}</title>
+
+<style>
+body {font-family:Arial;background:#111;color:white;margin:0}
+.container {padding:20px}
+.hero {text-align:center;padding:40px}
+.btn {background:#25D366;padding:12px 20px;border-radius:8px;color:white;text-decoration:none}
+.card {background:#222;padding:15px;border-radius:10px;margin-top:10px}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+<h1>{{NAMA_USAHA}}</h1>
+<p>{{DESKRIPSI}}</p>
+<a class="btn" href="https://wa.me/{{WA}}">Pesan Sekarang</a>
+</div>
+
+<div class="container">
+<h2>Menu Andalan</h2>
+
+<div class="card">
+<h3>{{MENU_1}}</h3>
+<p>{{HARGA_1}}</p>
+</div>
+
+<div class="card">
+<h3>{{MENU_2}}</h3>
+<p>{{HARGA_2}}</p>
+</div>
+
+<div class="card">
+<h3>{{MENU_3}}</h3>
+<p>{{HARGA_3}}</p>
+</div>
+
+</div>
+
+<a href="https://wa.me/{{WA}}" 
+style="position:fixed;bottom:20px;right:20px;background:#25D366;padding:15px;border-radius:50%">
+WA
+</a>
+
+</body>
+</html>
